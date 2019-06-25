@@ -1,4 +1,4 @@
-# Formato de la copa concacaf
+# Formato de la Copa concacaf
 
 ## 2008-2013
 
