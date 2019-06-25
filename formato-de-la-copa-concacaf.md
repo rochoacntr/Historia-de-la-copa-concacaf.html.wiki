@@ -20,6 +20,7 @@ En la edición 2012-13 se modificó al formato, formando ocho grupos de tres equ
 En la fase final, los ocho equipos clasificados jugaban con el sistema de eliminación directa a ida y vuelta para definir el campeón, con el mismo formato de clasificación que las fases finales de las ediciones anteriores. Los emparejamientos de cuartos de final se realizaban de acuerdo a las posiciones de los equipos según una tabla general con los resultados de la primera fase. Un finalista resultaba de los enfrentamientos entre el 1° y 8° lugar, y el 4° y 5° lugar; el otro finalista resultaba de los enfrentamientos entre el 2° y 7° lugar y el 3° y 6° lugar.
 
 ## 2017-Presente
+[Trofeo otorgado al campeón del torneo desde la temporada 2018.](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Trofeo_de_Liga_de_Campeones_Concacaf.svg/320px-Trofeo_de_Liga_de_Campeones_Concacaf.svg.png)
 
 Trofeo otorgado al campeón del torneo desde la temporada 2018.
 Para la temporada 2017-18, se creó la Liga Concacaf, que se juega en el primer semestre de cada temporada entre clubes de Centroamérica y el Caribe.8​ El campeón de este torneo accede a la Liga de Campeones, que se juega el segundo semestre de la temporada. A partir de 2019, los 6 mejores equipos de la Liga Concacaf acceden a la Liga de Campeones.
